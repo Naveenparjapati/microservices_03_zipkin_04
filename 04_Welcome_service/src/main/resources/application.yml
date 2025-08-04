@@ -1,0 +1,14 @@
+#spring.application.name=04_Welcome_service
+spring:
+  application:
+    name: Welcome-service
+  boot:
+    admin:
+      client:
+        url: http://localhost:1111/
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
